@@ -23,10 +23,22 @@ namespace JAGOM.Core.Entities
         public int SubmittedBy { get; set; }
         public int? ApprovedBy { get; set; }
         public DateTime? ApprovedAt { get; set; }
+        // Add these properties
+        public bool IsEdited { get; set; } = false;
+        public int? EditedBy { get; set; }
+        public DateTime? EditedAt { get; set; }
+        public string? EditReason { get; set; }
+        public string? RejectionReason { get; set; }
+        public string? ApprovalComment { get; set; }
+
+        // Navigation property
+        public virtual User? Editor { get; set; }
 
         // Navigation properties
         public virtual Branch? Branch { get; set; }
         public virtual User? Submitter { get; set; }
         public virtual User? Approver { get; set; }
+
+
     }
 }
