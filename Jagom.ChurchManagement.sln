@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36119.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jagom.ChurchAPI", "Jagom.ChurchAPI\Jagom.ChurchAPI.csproj", "{448F96D9-8D30-4D95-ABC7-BC6021D3A294}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JAGOM.Core", "JAGOM.Core\JAGOM.Core.csproj", "{12461B5D-3E7F-44FB-8A28-CDD0D0D8CE08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JAGOM.Infrastructure", "JAGOM.Infrastructure\JAGOM.Infrastructure.csproj", "{3A066530-1FBA-4E71-A478-06D69D437514}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JAGOM.Service", "JAGOM.Service\JAGOM.Service.csproj", "{9BFFF301-CB12-4305-B50D-4A9FACDCD1A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{448F96D9-8D30-4D95-ABC7-BC6021D3A294}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{448F96D9-8D30-4D95-ABC7-BC6021D3A294}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{448F96D9-8D30-4D95-ABC7-BC6021D3A294}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{448F96D9-8D30-4D95-ABC7-BC6021D3A294}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12461B5D-3E7F-44FB-8A28-CDD0D0D8CE08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12461B5D-3E7F-44FB-8A28-CDD0D0D8CE08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12461B5D-3E7F-44FB-8A28-CDD0D0D8CE08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12461B5D-3E7F-44FB-8A28-CDD0D0D8CE08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A066530-1FBA-4E71-A478-06D69D437514}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A066530-1FBA-4E71-A478-06D69D437514}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A066530-1FBA-4E71-A478-06D69D437514}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A066530-1FBA-4E71-A478-06D69D437514}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BFFF301-CB12-4305-B50D-4A9FACDCD1A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BFFF301-CB12-4305-B50D-4A9FACDCD1A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BFFF301-CB12-4305-B50D-4A9FACDCD1A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BFFF301-CB12-4305-B50D-4A9FACDCD1A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C73A78B-0052-4233-BA5C-95BCA423C9DA}
+	EndGlobalSection
+EndGlobal

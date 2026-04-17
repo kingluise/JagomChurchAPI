@@ -1,0 +1,6 @@
+@Jagom.ChurchAPI_HostAddress = http://localhost:5079
+
+GET {{Jagom.ChurchAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
